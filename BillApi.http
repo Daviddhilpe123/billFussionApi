@@ -1,0 +1,10 @@
+@BillApi_HostAddress = http://localhost:5285
+
+GET {{BillApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+GET {{BillApi_HostAddress}}/
+Accept: text/html
+
+
+###
